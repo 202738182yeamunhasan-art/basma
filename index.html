@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday, Basma ♥</title>
+  <meta name="claude:search" content="A personal birthday greeting page styled like a scrapbook poster. Cream paper texture, terracotta script lettering, tilted polaroid photos, a cut-out sticker photo and hand-drawn hearts, followed by a love letter, a photo gallery and a spot for a song video.">
+  <meta name="description" content="A little birthday website for Basma.">
+  <meta name="theme-color" content="#ebe5dc">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Galada&family=Mr+Dafoe&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- ================= OPENING ENVELOPE ================= -->
+  <div class="intro" id="intro">
+    <div class="env-wrap">
+      <p class="intro-for">for my Basma</p>
+      <button class="envelope" id="open-env" aria-label="Open your birthday letter">
+        <span class="env-back"></span>
+        <span class="env-card"><span>happy birthday</span></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal">B</span>
+      </button>
+      <p class="intro-hint">tap the seal to open ♥</p>
+    </div>
+  </div>
+
+  <!-- Hand-drawn shapes used across the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+        <line x1="0" y1="0" x2="0" y2="7" stroke="#b5492f" stroke-width="3.2" stroke-linecap="round"/>
+      </pattern>
+      <symbol id="heart" viewBox="0 0 100 92">
+        <path d="M50 84 C 22 64, 6 46, 11 26 C 15 10, 38 6, 49 27 C 59 7, 85 8, 89 27 C 94 47, 76 64, 50 84 Z" fill="url(#hatch)" opacity=".85"/>
+        <path d="M50 86 C 20 65, 3 46, 9 25 C 14 7, 39 4, 50 26 C 60 5, 88 6, 91 27 C 95 48, 77 66, 49 85" fill="none" stroke="#b5492f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M48 83 C 24 66, 8 48, 13 28 C 17 13, 37 10, 48 29" fill="none" stroke="#b5492f" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      </symbol>
+      <symbol id="brush-v" viewBox="0 0 20 400" preserveAspectRatio="none">
+        <path d="M10 4 C 12 80, 7 160, 11 240 S 9 360, 10 396" fill="none" stroke="#b5492f" stroke-width="5" stroke-linecap="round" stroke-dasharray="90 7 30 5 140 9 60 4"/>
+        <path d="M13 30 C 14 110, 9 190, 12 270 S 11 350, 12 380" fill="none" stroke="#b5492f" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="40 10 70 6 20 8" opacity=".8"/>
+      </symbol>
+      <symbol id="brush-h" viewBox="0 0 400 24" preserveAspectRatio="none">
+        <path d="M4 16 C 80 12, 160 10, 240 8 S 360 4, 396 3" fill="none" stroke="#b5492f" stroke-width="5" stroke-linecap="round" stroke-dasharray="70 6 120 8 40 5 90"/>
+        <path d="M30 21 C 110 18, 190 16, 260 14 S 350 11, 380 10" fill="none" stroke="#b5492f" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="50 8 30 6 80" opacity=".8"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ================= HERO (the "poster") ================= -->
+  <header class="poster" id="top">
+    <div class="poster-inner">
+
+      <figure class="polaroid p-a" data-depth="-0.12" data-full="photos/p09.jpg">
+        <img src="photos/p09.jpg" alt="Basma and me smiling together" fetchpriority="high">
+      </figure>
+
+      <svg class="heart h-1"><use href="#heart"/></svg>
+
+      <h1 class="title">
+        <span class="t-happy">happy</span>
+        <span class="t-bday">birthday</span>
+      </h1>
+
+      <figure class="polaroid p-b" data-depth="0.08" data-full="photos/p11.jpg">
+        <img src="photos/p11.jpg" alt="Us on the beach at sunset">
+      </figure>
+
+      <svg class="brush brush-left"><use href="#brush-v"/></svg>
+
+      <p class="name" data-depth="0.05">Basma</p>
+
+      <!-- ✏️ EDIT THE SHORT NOTE HERE (keep it short so it fits the poster) -->
+      <p class="note">
+        To the girl who turns ordinary days into sunsets by the sea.
+        Thank you for every laugh, every walk, every little moment with you.
+        Some feelings are too big for plain words, so I wrote you a song.
+        Happy birthday, my love.
+      </p>
+
+      <svg class="heart h-2"><use href="#heart"/></svg>
+      <svg class="heart h-3"><use href="#heart"/></svg>
+
+      <figure class="polaroid p-c" data-depth="-0.18" data-full="photos/p17.jpg">
+        <img src="photos/p17.jpg" alt="Basma in a red veil">
+      </figure>
+
+      <img class="sticker" data-depth="-0.06" src="photos/sticker-us.png" alt="Basma and me">
+      <span class="tag">my always first priority ♥</span>
+
+      <svg class="brush brush-bottom"><use href="#brush-h"/></svg>
+    </div>
+
+    <a class="scroll-hint" href="#moments" aria-label="Scroll down">scroll for more ♥</a>
+  </header>
+
+  <main>
+
+    <!-- ================= LETTER ================= -->
+    <section class="letter-wrap reveal" id="letter">
+      <div class="letter">
+        <span class="tape tape-l"></span><span class="tape tape-r"></span>
+        <h2 class="script">dear Basma,</h2>
+        <!-- ✏️ EDIT THE LONGER LETTER HERE. Each <p> is a paragraph. -->
+        <p>Another year of you, and I still can’t believe I get to be the one standing next to you in all these pictures.</p>
+        <p>You are my calm on loud days, my favourite person to get lost with, and the reason the sky looks prettier at sunset. Thank you for your patience, your silly jokes, your beautiful smile, and for choosing me again and again.</p>
+        <p>I hope this year is as kind, as soft and as bright as you are. I’ll be right here for all of it.</p>
+        <p class="sign">forever yours ♥</p>
+        <svg class="heart letter-heart"><use href="#heart"/></svg>
+      </div>
+    </section>
+
+    <!-- ================= FIRST PRIORITY ================= -->
+    <section class="priority" id="priority">
+      <div class="ribbon"><div class="ribbon-track"><span>you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥</span><span aria-hidden="true">you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥</span></div></div>
+
+      <div class="priority-inner">
+        <div class="stamp reveal" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <circle cx="100" cy="100" r="96" fill="none" stroke="#b5492f" stroke-width="2" stroke-dasharray="3 5"/>
+            <circle cx="100" cy="100" r="62" fill="none" stroke="#b5492f" stroke-width="1.5"/>
+            <text><textPath href="#circle" class="stamp-text">always first priority • always first priority • </textPath></text>
+          </svg>
+          <svg class="heart stamp-heart"><use href="#heart"/></svg>
+        </div>
+
+        <div class="priority-words reveal">
+          <!-- ✏️ EDIT THE "FIRST PRIORITY" WORDS HERE -->
+          <p class="write w1">you are my</p>
+          <p class="write w2">always</p>
+          <p class="write w3">first priority</p>
+          <p class="priority-note reveal">Before every plan, above every worry, in every prayer and every “what’s next”, it’s you, Basma. It was you yesterday, it’s you today, and it will be you tomorrow.</p>
+        </div>
+
+        <figure class="polaroid priority-photo reveal" data-full="photos/p06.jpg">
+          <span class="tape tape-l"></span>
+          <img src="photos/p06.jpg" alt="Us smiling together" loading="lazy">
+          <figcaption>always you</figcaption>
+        </figure>
+      </div>
+
+      <div class="ribbon ribbon-2"><div class="ribbon-track"><span>you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥</span><span aria-hidden="true">you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥ you are my always first priority ♥</span></div></div>
+    </section>
+
+    <!-- ================= LITTLE THINGS (tap to flip) ================= -->
+    <section class="things" id="things">
+      <h2 class="script section-title reveal">little things I love about you</h2>
+      <p class="things-hint reveal">tap a card ♥</p>
+      <!-- ✏️ EDIT THE CARDS HERE: the text inside class="back" -->
+      <div class="cards">
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>1</b></span><span class="back">your smile when you’re trying not to laugh</span></button>
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>2</b></span><span class="back">how safe and calm I feel next to you</span></button>
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>3</b></span><span class="back">you watch the sunset, I watch you</span></button>
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>4</b></span><span class="back">your kindness, even on the hard days</span></button>
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>5</b></span><span class="back">how any place feels like home with you</span></button>
+        <button class="card reveal"><span class="front"><svg class="heart"><use href="#heart"/></svg><b>6</b></span><span class="back">that my love is also my best friend</span></button>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="moments" id="moments">
+      <h2 class="script section-title reveal">our little moments</h2>
+      <svg class="brush brush-title"><use href="#brush-h"/></svg>
+      <p class="swipe-hint">swipe for more of us →</p>
+
+      <!-- ✏️ Captions are the text inside <figcaption>. Change them freely. -->
+      <div class="gallery">
+        <figure class="polaroid g reveal" data-full="photos/p01.jpg"><img src="photos/p01.jpg" alt="Selfie together" loading="lazy"><figcaption>you &amp; me</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p04.jpg"><img src="photos/p04.jpg" alt="Us in red" loading="lazy"><figcaption>matching in red</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p08.jpg"><img src="photos/p08.jpg" alt="Basma in a café" loading="lazy"><figcaption>my favourite view</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p02.jpg"><img src="photos/p02.jpg" alt="Dinner selfie" loading="lazy"><figcaption>date night</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p10.jpg"><img src="photos/p10.jpg" alt="Sunset together" loading="lazy"><figcaption>golden hour</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p15.jpg"><img src="photos/p15.jpg" alt="Basma in a blue saree" loading="lazy"><figcaption>so pretty it hurts</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p07.jpg"><img src="photos/p07.jpg" alt="On a ride together" loading="lazy"><figcaption>up in the sky</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p12.jpg"><img src="photos/p12.jpg" alt="On the rocks at sunset" loading="lazy"><figcaption>by the sea</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p14.jpg"><img src="photos/p14.jpg" alt="Under a big tree" loading="lazy"><figcaption>under our tree</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p03.jpg"><img src="photos/p03.jpg" alt="Two silhouettes by the water" loading="lazy"><figcaption>same sky</figcaption></figure>
+        <figure class="polaroid g reveal" data-full="photos/p13.jpg"><img src="photos/p13.jpg" alt="Us by the water" loading="lazy"><figcaption>sunny days</figcaption></figure>
+      </div>
+
+      <img class="sticker sticker-2 reveal" src="photos/sticker-us-2.png" alt="Basma and me" loading="lazy">
+    </section>
+
+    <!-- ================= VIDEO / SONG ================= -->
+    <section class="song reveal" id="song">
+      <div class="vinyl" aria-hidden="true"><span>তুমি আছো বলে</span></div>
+      <h2 class="script section-title">a song for you</h2>
+      <p class="bangla">তুমি আছো বলে</p>
+      <p class="song-sub">written by me, for you, because you are here</p>
+
+      <div class="video-frame">
+        <span class="tape tape-l"></span><span class="tape tape-r"></span>
+        <!-- 🎬 THE VIDEO GOES HERE.
+             Do not edit this box. Paste your link into VIDEO_URL at the top of script.js
+             (YouTube, Google Drive, Vimeo, or a direct .mp4 link all work). -->
+        <div class="video-box" id="video-box">
+          <div class="video-placeholder">
+            <svg class="heart"><use href="#heart"/></svg>
+            <p>the video is coming soon…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENDING ================= -->
+    <footer class="ending reveal">
+      <svg class="heart end-heart"><use href="#heart"/></svg>
+      <p class="script end-line">I love you, Basma</p>
+      <p class="end-small">you are, and always will be, my first priority ♥</p>
+      <a class="back-top" href="#top">back to the top</a>
+    </footer>
+  </main>
+
+  <!-- Lightbox for opening photos big -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">×</button>
+    <img alt="">
+  </div>
+
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <div class="petals" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
